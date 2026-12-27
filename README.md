@@ -1,6 +1,6 @@
 # 3D Phaseless Inverse Scattering from One Sphere and a Spherical Patch (Lean 4.36.0)
 
-Standalone, axiom-clean, 185-module Lean 4.36.0 + Mathlib formalization establishing **global uniqueness for 3D phaseless inverse scattering at a single fixed wavenumber `k > 0`** using only total-field intensities `‖u(x, θ)‖²` on **one exterior sphere `‖x‖ = R_s > 3ρ`** — and even on an **arbitrary nonempty open patch** of that sphere — with incident plane waves alone and **no reference waves** (refining Novikov 2015, *Bull. Sci. Math.* 139(8), Theorem 2.3):
+Standalone, axiom-clean, 110-module Lean 4.36.0 + Mathlib formalization establishing **global uniqueness for 3D phaseless inverse scattering at a single fixed wavenumber `k > 0`** using only total-field intensities `‖u(x, θ)‖²` on **one exterior sphere `‖x‖ = R_s > 3ρ`** — and even on an **arbitrary nonempty open patch** of that sphere — with incident plane waves alone and **no reference waves** (refining Novikov 2015, *Bull. Sci. Math.* 139(8), Theorem 2.3):
 
 1. **`phaseless_sphere_uniqueness_3d` (Theorem B):** Non-resonant contrasts `η₁, η₂ ∈ L^∞(X)` (`X ⊆ closedBall 0 ρ`) with identical total-field intensities `‖u(x, θ)‖²` on one sphere `‖x‖ = R_s > 3ρ` for all unit incident directions `θ ∈ S²` at one `k > 0` satisfy `η₁ = η₂`.
 2. **`phaseless_patch_uniqueness_3d` (Patch Theorem B):** The same global uniqueness holds when intensities are recorded only on a nonempty open patch `U ∩ {‖x‖ = R_s}` of the sphere.

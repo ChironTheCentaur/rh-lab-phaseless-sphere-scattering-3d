@@ -88,21 +88,24 @@ private lemma isTotalField_eq_totalField (k : ℝ) {X : Set R3} (hX : Measurable
       (MathlibExt.Analysis.Scattering.BornCGOHybridTomography3D.lInfToSupportedL2 hX hρ hXsub η)
       θ := by
   have hTeq := isLSOp_eq_helmholtzVolumeBilin k hX hρ hXsub η hT
-  subst hTeq
   have h1 : (1 - T) u =
       MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave k θ X := by
     apply MeasureTheory.Lp.ext
-    have hsub : (1 - T) u = u - T u := by simp [ContinuousLinearMap.sub_apply]
+    have hsub : (1 - T) u = u - T u := by rw [sub_apply, one_apply_eq_self]
     rw [hsub]
     filter_upwards [hu,
       MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave_coeFn k θ X]
       with x hx1 hx2
     exact hx1.trans hx2.symm
-  calc u = (Ring.inverse (1 - T) * (1 - T)) u := by rw [Ring.inverse_mul_cancel _ hU]; rfl
-    _ = Ring.inverse (1 - T) ((1 - T) u) := rfl
-    _ = Ring.inverse (1 - T)
-          (MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave k θ X) := by
-        rw [h1]
+  have h2 : u = Ring.inverse (1 - T)
+      (MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave k θ X) := by
+    calc u = (Ring.inverse (1 - T) * (1 - T)) u := by rw [Ring.inverse_mul_cancel _ hU]; rfl
+      _ = Ring.inverse (1 - T) ((1 - T) u) := rfl
+      _ = Ring.inverse (1 - T)
+            (MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave k θ X) := by
+          rw [h1]
+  rw [h2, hTeq]
+  rfl
 
 theorem phaseless_sphere_uniqueness_3d
     {k : ℝ} (hk : 0 < k) {X : Set R3} (hX : MeasurableSet X) {ρ : ℝ} (hρ : 0 < ρ)
@@ -218,7 +221,8 @@ theorem phaseless_patch_and_separation_nonvacuity_3d {k : ℝ} (hk : 0 < k) :
         change ((1 - T) * Ring.inverse (1 - T))
           (MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave k θ X) = _
         rw [hmul]; rfl
-      simpa [ContinuousLinearMap.sub_apply] using h1
+      rw [sub_apply, one_apply_eq_self] at h1
+      exact h1
     rw [IsTotalField, hEq]
     exact MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave_coeFn k θ X
 
