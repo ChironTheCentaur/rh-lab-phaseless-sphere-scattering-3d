@@ -105,7 +105,6 @@ private lemma isTotalField_eq_totalField (k : ℝ) {X : Set R3} (hX : Measurable
             (MathlibExt.Analysis.Scattering.HelmholtzVolumeScattering.incidentPlaneWave k θ X) := by
           rw [h1]
   rw [h2, hTeq]
-  rfl
 
 theorem phaseless_sphere_uniqueness_3d
     {k : ℝ} (hk : 0 < k) {X : Set R3} (hX : MeasurableSet X) {ρ : ℝ} (hρ : 0 < ρ)
