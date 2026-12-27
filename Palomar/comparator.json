@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "PhaselessSphereScattering3DChallenge.phaseless_sphere_uniqueness_3d",
+    "PhaselessSphereScattering3DChallenge.phaseless_patch_uniqueness_3d",
+    "PhaselessSphereScattering3DChallenge.phaseless_three_ball_separation_3d",
+    "PhaselessSphereScattering3DChallenge.phaseless_separation_overlap_counterexample_3d",
+    "PhaselessSphereScattering3DChallenge.phaseless_patch_and_separation_nonvacuity_3d"
+  ],
+  "definition_names": [
+    "PhaselessSphereScattering3DChallenge.R3",
+    "PhaselessSphereScattering3DChallenge.LInfR3",
+    "PhaselessSphereScattering3DChallenge.helmholtzGreen3D",
+    "PhaselessSphereScattering3DChallenge.planeWaveFun",
+    "PhaselessSphereScattering3DChallenge.lsIntegral",
+    "PhaselessSphereScattering3DChallenge.IsLSOp",
+    "PhaselessSphereScattering3DChallenge.IsTotalField",
+    "PhaselessSphereScattering3DChallenge.totalWaveAt",
+    "PhaselessSphereScattering3DChallenge.farFieldInt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

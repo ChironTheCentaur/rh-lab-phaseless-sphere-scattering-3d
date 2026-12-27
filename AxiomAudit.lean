@@ -1,0 +1,13 @@
+/-
+Copyright 2026 Skyler Niedzielski.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+-/
+module
+
+public import Palomar.Solution
+
+#print axioms PhaselessSphereScattering3DChallenge.phaseless_sphere_uniqueness_3d
+#print axioms PhaselessSphereScattering3DChallenge.phaseless_patch_uniqueness_3d
+#print axioms PhaselessSphereScattering3DChallenge.phaseless_three_ball_separation_3d
+#print axioms PhaselessSphereScattering3DChallenge.phaseless_separation_overlap_counterexample_3d
+#print axioms PhaselessSphereScattering3DChallenge.phaseless_patch_and_separation_nonvacuity_3d

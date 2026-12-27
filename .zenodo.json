@@ -1,0 +1,20 @@
+{
+  "title": "3D Phaseless Inverse Scattering from One Sphere and a Spherical Patch without Reference Waves (Lean 4.36.0)",
+  "upload_type": "software",
+  "description": "Standalone 185-module Lean 4.36.0 + Mathlib formalization proving global uniqueness for 3D phaseless inverse scattering at one fixed wavenumber from total-field intensities on one sphere ||x|| = R_s > 3 rho and on an arbitrary nonempty open patch, using plane waves only with no reference wave, plus three-ball source separation, overlap counterexample, and non-vacuity.",
+  "creators": [
+    {
+      "name": "Niedzielski, Skyler"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "phaseless inverse scattering",
+    "phase retrieval",
+    "Helmholtz equation",
+    "Lippmann-Schwinger equation",
+    "single sphere uniqueness",
+    "partial data"
+  ]
+}
